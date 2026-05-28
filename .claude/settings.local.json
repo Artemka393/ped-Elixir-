@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(elixir enum_pipe.exs)",
+      "Bash(elixir processes.exs)",
+      "Bash(elixir pattern_matching.exs)",
+      "Bash(elixir genserver.exs)",
+      "PowerShell(gh auth status 2>&1)"
+    ]
+  }
+}
